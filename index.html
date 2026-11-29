@@ -422,7 +422,7 @@ footer{background:var(--ink);color:#b7a88f;padding:38px 0;font-size:13.5px}
     <div class="hero-grid">
       <div>
         <span class="case-no">дело № 2026-В · заведено читателями</span>
-        <h1>Книжный бестселлер 2026. <em>Лучший мистический триллер</em></h1>
+        <h1>«Вентура» Рене Миньярд — <em>мистический триллер 2026 года</em></h1>
         <p class="lead"><b>«Вентура» Рене Миньярд</b> — роман, в котором тревога прячется в обычных вещах: школьный коридор, чужой взгляд, выключенный телефон. И вопрос, на который никто не хочет отвечать.</p>
         <div class="cta-row">
           <a class="btn btn-red" href="https://mybook.ru/author/rene-minyard/ventura/?ysclid=mwzg95gs7c172544969" target="_blank" rel="noopener">Читать на MyBook ↗</a>
@@ -491,7 +491,7 @@ footer{background:var(--ink);color:#b7a88f;padding:38px 0;font-size:13.5px}
 <section id="book" class="paper-sec" aria-label="О книге">
   <div class="wrap">
     <p class="kicker rv">материалы дела · лист 1</p>
-    <h2 class="rv">Аннотация</h2>
+    <h2 class="rv">Аннотация книги Вентура</h2>
     <article class="sheet rv">
       <span class="pub-stamp" aria-hidden="true">опубликовано · 2026</span>
       <p class="annot-hook">Школа хранит не только знания, но и смерть.</p>
@@ -643,7 +643,6 @@ footer{background:var(--ink);color:#b7a88f;padding:38px 0;font-size:13.5px}
         <div class="fmeta"><span>от 10 символов</span><span class="cnt" id="cmCount">0 / 600</span></div>
         <p class="ferr" id="cmErr" role="alert"></p>
         <button class="btn btn-red" id="cmSubmit" type="submit" disabled>Заверить и опубликовать</button>
-        <p class="fnote">Комментарий появится в ленте сразу и сохранится в этом браузере. Свой комментарий можно удалить.</p>
       </form>
 
       <div class="disc-list">
@@ -654,7 +653,38 @@ footer{background:var(--ink);color:#b7a88f;padding:38px 0;font-size:13.5px}
             <button type="button" data-sort="top" aria-pressed="false">Популярные</button>
           </div>
         </div>
-        <div id="cmList" aria-live="polite"></div>
+        <div id="cmList" aria-live="polite">
+  <article class="cm">
+    <div class="cm-top">
+      <span class="ava" aria-hidden="true" style="background:linear-gradient(135deg,#b3261e,#8c1a14)">МП</span>
+      <div class="cm-who">
+        <p class="cm-name">Марина П.</p>
+        <p class="cm-meta"><span class="stars" aria-label="Оценка 5 из 5"><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span></span><span>недавно</span></p>
+      </div>
+    </div>
+    <p class="cm-text">Читала, понравилось. Прочитала за день😊</p>
+  </article>
+  <article class="cm">
+    <div class="cm-top">
+      <span class="ava" aria-hidden="true" style="background:linear-gradient(135deg,#1f4e79,#153a5c)">О</span>
+      <div class="cm-who">
+        <p class="cm-name">Оля</p>
+        <p class="cm-meta"><span class="stars" aria-label="Оценка 5 из 5"><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span></span><span>2 дня назад</span></p>
+      </div>
+    </div>
+    <p class="cm-text">Это лучшее что я когда либо видела! Я настолько прониклась этой книгой, что после прочтения осознала мир иначе и стала абсолютно другим человеком! Спасибо автору огромное за это творение и за его творчество. Теперь хочу поскорее прочитать все ее книги)</p>
+  </article>
+  <article class="cm">
+    <div class="cm-top">
+      <span class="ava" aria-hidden="true" style="background:linear-gradient(135deg,#2f6b4f,#1e4a35)">М</span>
+      <div class="cm-who">
+        <p class="cm-name">Марк</p>
+        <p class="cm-meta"><span class="stars" aria-label="Оценка 5 из 5"><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span><span class="s f">★</span></span><span>6 дней назад</span></p>
+      </div>
+    </div>
+    <p class="cm-text">Книга не просто читается — она подкрадывается сзади и хватает за горло в самый неподходящий момент. Атмосфера такая, что каждый абзац дышит тревогой, а от диалогов хочется оглядываться через плечо.</p>
+  </article>
+</div>
         <div class="cm-actions rv">
           <button class="btn cm-more" type="button">Читать остальные комментарии <span id="cmRest">+48</span></button>
         </div>
@@ -986,13 +1016,6 @@ if("IntersectionObserver" in window&&links.length){
 }
 var hdr=$("#hdr");
 window.addEventListener("scroll",function(){hdr.classList.toggle("sc",window.scrollY>10)},{passive:true});
-if(location.protocol==="http:"||location.protocol==="https:"){
-  try{
-    var clean=location.origin+location.pathname;
-    var c=document.createElement("link");c.rel="canonical";c.href=clean;document.head.appendChild(c);
-    var og=document.createElement("meta");og.setAttribute("property","og:url");og.content=clean;document.head.appendChild(og);
-  }catch(e){}
-}
 })();
 </script>
 </body>
