@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /*?
+Clean-param: ysclid&utm_source&utm_medium&utm_campaign&utm_content&utm_term&gclid&fbclid&from
+
+User-agent: Yandex
+Allow: /
+Disallow: /*?
+Clean-param: ysclid&utm_source&utm_medium&utm_campaign&utm_content&utm_term&gclid&fbclid&from
+
+Sitemap: https://venturarene.github.io/Venturaa/sitemap.xml
